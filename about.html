@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="关于柯美城，界面与交互设计。">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>关于 · 柯美城</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script src="motion.js?v=5" defer></script>
+</head>
+<body class="page-shell">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header frame">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>设计作品集</a>
+    <nav class="header-links" aria-label="主要导航">
+      <a href="index.html">首页</a>
+      <a href="work.html">作品</a>
+      <a href="about.html" aria-current="page">关于</a>
+    </nav>
+  </header>
+
+  <main class="about frame" id="main" aria-labelledby="about-title">
+    <div>
+      <h1 id="about-title">柯美城</h1>
+      <p class="about-role">界面与交互设计</p>
+    </div>
+    <div class="about-copy">
+      <p>我关注界面的信息层级、交互反馈，以及图标如何传达功能。</p>
+      <a class="primary-link" href="work.html">浏览作品</a>
+    </div>
+  </main>
+
+  <footer class="footer frame"><span>柯美城 · 设计作品集</span><a href="index.html">返回首页</a></footer>
+  <button class="menu-toggle" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false" hidden>
+    <span aria-hidden="true"></span><span aria-hidden="true"></span>
+  </button>
+  <dialog class="site-menu" id="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading">
+      <h2 id="menu-title">菜单</h2>
+      <form method="dialog"><button class="menu-close" type="submit" aria-label="关闭菜单" autofocus><span aria-hidden="true"></span><span aria-hidden="true"></span></button></form>
+    </div>
+    <nav aria-label="全部页面">
+      <a href="index.html" data-menu-link>首页</a>
+      <a href="work.html" data-menu-link>作品</a>
+      <a href="about.html" data-menu-link aria-current="page">关于</a>
+    </nav>
+  </dialog>
+</body>
+</html>

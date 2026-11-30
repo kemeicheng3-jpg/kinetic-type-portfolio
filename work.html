@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="柯美城的界面与交互设计作品。">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>精选作品 · 柯美城</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=9">
+  <script src="motion.js?v=5" defer></script>
+  <script src="work-preview.js?v=9" defer></script>
+</head>
+<body class="page-shell work-page">
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="header frame">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>设计作品集</a>
+    <nav class="header-links" aria-label="主要导航">
+      <a href="index.html">首页</a>
+      <a href="work.html" aria-current="page">作品</a>
+      <a href="about.html">关于</a>
+    </nav>
+  </header>
+
+  <main class="work frame" id="main" aria-labelledby="work-title">
+    <div class="work-heading">
+      <h1 id="work-title">精选<span>作品</span></h1>
+      <p>从日常使用场景出发，<br>探索界面、图标和交互流程。</p>
+    </div>
+    <ul class="project-list">
+      <li>
+        <a class="project-link" href="xingying.html" data-preview-src="media/xingying-preview.webp">
+          <span class="project-visual film-art" aria-hidden="true">
+            <img class="film-device" src="media/xingying-screen-6.webp" alt="">
+            <img class="film-device" src="media/xingying-screen-7.webp" alt="">
+            <span class="view-stamp" lang="en">View</span>
+          </span>
+          <div class="project-copy">
+            <h2>星影视频 App</h2>
+            <p class="project-kind">移动端产品设计</p>
+            <p class="project-detail">把找片、筛选和播放串成一条夜间观影路径。</p>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a class="project-link" href="ai-icons.html" data-preview-src="media/icons-10.webp">
+          <span class="project-visual icon-art" aria-hidden="true"><img src="media/icons-gallery.webp" alt=""><span class="view-stamp" lang="en">View</span></span>
+          <div class="project-copy">
+            <h2>AI 知识助手图标系统</h2>
+            <p class="project-kind">图标与视觉规范</p>
+            <p class="project-detail">用同一套栅格和描边，为十项功能画出各自的形状。</p>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a class="project-link" href="coffee.html" data-preview-src="media/coffee-18.webp">
+          <span class="project-visual coffee-art" aria-hidden="true"><img src="media/coffee-gallery.webp" alt=""><span class="view-stamp" lang="en">View</span></span>
+          <div class="project-copy">
+            <h2>咖啡新手口味推荐</h2>
+            <p class="project-kind">小程序设计 · 小组项目</p>
+            <p class="project-detail">从新手调研入手，梳理口味选择与点单的信息架构。</p>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="footer frame"><span>柯美城 · 设计作品集</span><a href="index.html">返回首页</a></footer>
+  <button class="menu-toggle" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false" hidden>
+    <span aria-hidden="true"></span><span aria-hidden="true"></span>
+  </button>
+  <dialog class="site-menu" id="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading">
+      <h2 id="menu-title">菜单</h2>
+      <form method="dialog"><button class="menu-close" type="submit" aria-label="关闭菜单" autofocus><span aria-hidden="true"></span><span aria-hidden="true"></span></button></form>
+    </div>
+    <nav aria-label="全部页面">
+      <a href="index.html" data-menu-link>首页</a>
+      <a href="work.html" data-menu-link aria-current="page">作品</a>
+      <a href="about.html" data-menu-link>关于</a>
+    </nav>
+  </dialog>
+</body>
+</html>

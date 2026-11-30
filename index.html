@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="柯美城的界面与交互设计作品集。">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>柯美城 · 设计作品集</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/noto-sans-sc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script>
+    function openSectionPage() {
+      const page = { '#work': 'work.html', '#about': 'about.html' }[location.hash];
+      if (page) location.replace(page);
+      return Boolean(page);
+    }
+
+    function shouldPlayIntro() {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
+
+      const key = 'portfolio.intro-played-in-tab';
+      try {
+        if (sessionStorage.getItem(key)) return false;
+        sessionStorage.setItem(key, '1');
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    if (!openSectionPage() && (!location.hash || location.hash === '#home') && shouldPlayIntro()) {
+      document.documentElement.classList.add('has-entry');
+    }
+    window.addEventListener('hashchange', openSectionPage);
+  </script>
+  <script src="motion.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <div class="curtain" aria-hidden="true">
+    <div class="intro-words">
+      <span class="intro-line" lang="en">Hello</span>
+      <span class="intro-line" lang="fr" style="--intro-index: 0">Bonjour</span>
+      <span class="intro-line" lang="hi" style="--intro-index: 1">स्वागत हे</span>
+      <span class="intro-line" lang="it" style="--intro-index: 2">Ciao</span>
+      <span class="intro-line" lang="pt" style="--intro-index: 3">Olá</span>
+      <span class="intro-line" lang="ja" style="--intro-index: 4">おい</span>
+      <span class="intro-line" lang="sv" style="--intro-index: 5">Hallå</span>
+      <span class="intro-line" lang="de" style="--intro-index: 6">Guten tag</span>
+      <span class="intro-line" lang="nl" style="--intro-index: 7">Hallo</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="cover" id="home" aria-labelledby="cover-title" tabindex="-1">
+      <div class="cover-graphic" aria-hidden="true">
+        <img class="cover-sculpture" src="media/cover-ribbon.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      </div>
+      <header class="header frame">
+        <a class="brand" href="index.html" aria-label="设计作品集，首页">
+          <span class="brand-mark" aria-hidden="true"></span>设计作品集
+        </a>
+        <p class="cover-note"><span>关注移动端界面、</span><span>交互流程和图标系统。</span></p>
+      </header>
+
+      <div class="stage">
+        <div class="stage-art">
+          <h1 class="wordmark" id="cover-title">
+            <span class="sr-only" lang="en">PORTFOLIO</span>
+            <svg class="wordmark-defs" width="0" height="0" aria-hidden="true" focusable="false">
+              <defs>
+                <path id="letter-p" fill-rule="evenodd" d="M0 0H56C83 0 97 14 97 39V59C97 84 83 99 56 99H32V166H0ZM32 28V71H54Q66 71 66 59V40Q66 28 54 28Z"/>
+                <path id="letter-o" fill-rule="evenodd" d="M48-2C80-2 97 16 97 45V121C97 151 80 168 48 168S0 151 0 121V45C0 16 16-2 48-2ZM48 27Q32 27 32 44V122Q32 139 48 139T65 122V44Q65 27 48 27Z"/>
+                <path id="letter-r" fill-rule="evenodd" d="M0 0H55C82 0 96 14 96 39V58C96 77 89 88 74 95L101 166H66L43 102H32V166H0ZM32 28V74H53Q65 74 65 60V40Q65 28 53 28Z"/>
+                <path id="letter-t" d="M0 0H94V30H63V166H31V30H0Z"/>
+                <path id="letter-f" d="M0 0H85V29H32V69H77V98H32V166H0Z"/>
+                <path id="letter-l" d="M0 0H32V136H81V166H0Z"/>
+                <path id="letter-i" d="M0 0H32V166H0Z"/>
+                <g id="lettering-port">
+                  <use href="#letter-p"/>
+                  <use href="#letter-o" x="102"/>
+                  <use href="#letter-r" x="209"/>
+                  <use href="#letter-t" x="309"/>
+                </g>
+                <g id="lettering-folio">
+                  <use href="#letter-f"/>
+                  <use href="#letter-o" x="90"/>
+                  <use href="#letter-l" x="198"/>
+                  <use href="#letter-i" x="289"/>
+                  <use href="#letter-o" x="335"/>
+                </g>
+                <g id="lettering" transform="translate(49 24) skewX(-11)">
+                  <use href="#lettering-port"/>
+                  <use href="#lettering-folio" x="410"/>
+                </g>
+                <g id="lettering-stacked">
+                  <use href="#lettering-port" transform="translate(62 19) skewX(-11)"/>
+                  <use href="#lettering-folio" transform="translate(42 205) skewX(-11)"/>
+                </g>
+              </defs>
+            </svg>
+            <svg class="wordmark-wide" viewBox="0 0 910 229" aria-hidden="true" focusable="false">
+              <use class="wordmark-trace wordmark-trace--far" href="#lettering" x="-24" y="30"/>
+              <use class="wordmark-trace" href="#lettering" x="-12" y="15"/>
+              <use class="wordmark-face" href="#lettering"/>
+            </svg>
+            <svg class="wordmark-stacked" viewBox="0 0 490 406" aria-hidden="true" focusable="false">
+              <use class="wordmark-trace wordmark-trace--far" href="#lettering-stacked" x="-16" y="20"/>
+              <use class="wordmark-trace" href="#lettering-stacked" x="-8" y="10"/>
+              <use class="wordmark-face" href="#lettering-stacked"/>
+            </svg>
+          </h1>
+        </div>
+        <div class="cover-details">
+          <nav class="cover-nav" aria-label="主要导航">
+            <a class="cover-link cover-link--work" href="work.html">
+              <span>作品</span><span class="cover-link-symbol" aria-hidden="true"></span>
+            </a>
+            <a class="cover-link cover-link--about" href="about.html">
+              <span>关于</span><span class="cover-link-symbol" aria-hidden="true"></span>
+            </a>
+          </nav>
+          <div class="cover-profile">
+            <p class="cover-identity"><strong>柯美城</strong><span>界面与交互设计</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
